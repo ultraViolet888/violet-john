@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="violet" data-theme-preference="system">
+<html lang="en" data-theme="cyberpunk" data-theme-preference="cyberpunk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,10 +9,10 @@
     <script>
         (function () {
             try {
-                const storedTheme = localStorage.getItem("violet-theme") || "system";
+                const storedTheme = localStorage.getItem("violet-theme") || "cyberpunk";
                 const savedTheme = ["system", "violet", "night", "cyberpunk"].includes(storedTheme)
                     ? storedTheme
-                    : "system";
+                    : "cyberpunk";
                 const systemIsDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
                 const resolvedTheme =
                     savedTheme === "system"
@@ -22,8 +22,8 @@
                 document.documentElement.dataset.themePreference = savedTheme;
                 document.documentElement.dataset.theme = resolvedTheme;
             } catch (error) {
-                document.documentElement.dataset.theme = "violet";
-                document.documentElement.dataset.themePreference = "system";
+                document.documentElement.dataset.theme = "cyberpunk";
+                document.documentElement.dataset.themePreference = "cyberpunk";
             }
         })();
     </script>
@@ -48,10 +48,7 @@
                 I've collected a strange assortment of skills, experiences, and interests. They turn out to be useful in ways even I can't predict.
             </p>
 
-            <nav class="hero-links" aria-label="Contact links">
-                <a href="mailto:violetviola888@gmail.com" data-umami-event="contact-click" data-umami-event-destination="email" aria-label="Email" title="Email">
-                    <svg class="hero-link-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
-                </a>
+            <nav class="hero-links" aria-label="Profile links">
                 <a href="https://github.com/ultraviolet888" data-umami-event="contact-click" data-umami-event-destination="github" aria-label="GitHub profile" title="GitHub profile" target="_blank" rel="noopener noreferrer">
                     <svg class="hero-link-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>
                 </a>
@@ -429,47 +426,47 @@
             <template id="interest-calligraphy">
                 <div class="interest-story-content">
                     <h3>Fountain pens &amp; calligraphy</h3>
-                    <section class="interest-story-part"><h4>The rabbit hole</h4><p>I've been exploring fountain pens, inks, flex nibs, and cursive handwriting—discovering that something as familiar as writing can demand a surprising amount of physical attention.</p></section>
-                    <section class="interest-story-part"><h4>What I'm practicing</h4><p>Relaxing my grip, paying attention to where my hand rests, and learning how different nibs behave are all part of the work.</p></section>
-                    <section class="interest-story-part"><h4>What stays with me</h4><p>I'm drawn to the idea that a small, ordinary action can become more deliberate through practice.</p></section>
+                    <section class="interest-story-part"><h4>The rabbit hole</h4><p>Turns out, you don't have to write cursive the way they taught you in elementary school. I started replacing letters I didn't like until I'd basically invented my own font. Then came the fountain pens.</p></section>
+                    <section class="interest-story-part"><h4>What I'm practicing</h4><p>I love watching richly pigmented ink flow onto paper, changing thickness with every movement of my hand. It's a tiny thing that brings me an unreasonable amount of joy.</p></section>
+                    <section class="interest-story-part"><h4>What stays with me</h4><p>I can't function without handwritten to-do lists. Now I actually enjoy rewriting them. Which is good, because I do that a lot.</p></section>
                 </div>
             </template>
             <template id="interest-games">
                 <div class="interest-story-content">
                     <h3>Video games</h3>
-                    <section class="interest-story-part"><h4>The rabbit hole</h4><p>Video games are one of the subjects I return to, alongside reading and other kinds of storytelling.</p></section>
-                    <section class="interest-story-part"><h4>What I'm still figuring out</h4><p>I want to write more about the games, mechanics, and experiences that have stuck with me.</p></section>
-                    <section class="interest-story-part"><h4>What stayed with me</h4><p>This part of the story is still being written.</p></section>
+                    <section class="interest-story-part"><h4>The rabbit hole</h4><p>My gaming career started with Pokémon Red and escalated into countless late nights playing RuneScape. I've spent much of my life learning that loving something and having a healthy relationship with it aren't always the same thing.</p></section>
+                    <section class="interest-story-part"><h4>What I'm still figuring out</h4><p>I'm learning that spending less time on something doesn't necessarily mean I've changed my relationship with it. Sometimes I just find something else to fill the space.</p></section>
+                    <section class="interest-story-part"><h4>What stayed with me</h4><p>I love the competition, but I also love that there's almost always something I can get better at. The skills might be completely useless outside the game, but that doesn't make mastering them any less satisfying.</p></section>
                 </div>
             </template>
             <template id="interest-nails">
                 <div class="interest-story-content">
                     <h3>Nail painting</h3>
-                    <section class="interest-story-part"><h4>The rabbit hole</h4><p>Nail painting is another way I've made room for experimentation and personal expression.</p></section>
-                    <section class="interest-story-part"><h4>What I'm still exploring</h4><p>I want to capture the techniques, colors, and looks I've enjoyed trying rather than turn this into a list of products.</p></section>
-                    <section class="interest-story-part"><h4>What stayed with me</h4><p>I'm still collecting the details of this story.</p></section>
+                    <section class="interest-story-part"><h4>The rabbit hole</h4><p>I spent most of my childhood biting my nails until they bled. Around age 20, I decided I'd had enough and walked into a nail salon for my first manicure. The poor technician didn't have much to work with.</p></section>
+                    <section class="interest-story-part"><h4>What I'm still exploring</h4><p>After a handful of professional manicures, I decided they were too expensive and started doing my own nails. Unfortunately, I'm a perfectionist, and regular polish took forever. Eventually, I discovered gel polish, and there was no going back.</p></section>
+                    <section class="interest-story-part"><h4>What stayed with me</h4><p>Colorful nails make me happy. Smooth, glossy nails make me even happier. Sometimes it's that simple.</p></section>
                 </div>
             </template>
             <template id="interest-makeup">
                 <div class="interest-story-content">
                     <h3>Makeup</h3>
-                    <section class="interest-story-part"><h4>The rabbit hole</h4><p>I went through a period of trying lots of brands, product types, techniques, and styles—following the possibilities much further than I first expected.</p></section>
-                    <section class="interest-story-part"><h4>What became second nature</h4><p>Eventually, the experimentation settled into a particular winged-eyeliner style that I can do fairly well and quickly.</p></section>
-                    <section class="interest-story-part"><h4>What stayed with me</h4><p>The intensity faded, but what I learned didn't disappear. Something that once took a lot of exploration became a familiar part of how I express myself.</p></section>
+                    <section class="interest-story-part"><h4>The rabbit hole</h4><p>There was a period in my life when I started making some pretty significant changes, one small step at a time. Makeup was one of them. I started with an eyeliner pen, practiced at home, and eventually took it out into the world.</p></section>
+                    <section class="interest-story-part"><h4>What became second nature</h4><p>I'm a big believer in maximizing the ratio of value to effort. After experimenting with all kinds of makeup, winged eyeliner emerged as the clear winner. Lipstick and eyeshadow still make occasional guest appearances.</p></section>
+                    <section class="interest-story-part"><h4>What stayed with me</h4><p>After all that experimenting, the thing that stayed was simple: I like how I look with winged eyeliner.</p></section>
                 </div>
             </template>
             <template id="interest-fashion">
                 <div class="interest-story-content">
                     <h3>Fashion</h3>
-                    <section class="interest-story-part"><h4>The rabbit hole</h4><p>Clothes and styling give me another place to explore shape, texture, proportion, and personal expression.</p></section>
-                    <section class="interest-story-part"><h4>What I'm exploring</h4><p>I like experimenting with combinations, including how a distinctive detail can fit into an everyday outfit.</p></section>
-                    <section class="interest-story-part"><h4>What stayed with me</h4><p>I want to add more specific stories and photographs as this part of the page grows.</p></section>
+                    <section class="interest-story-part"><h4>The rabbit hole</h4><p>I still remember looking in the mirror the first time I wore a dress. I loved what I saw, even as I wrestled with why a particular arrangement of fabric could mean so much to me.</p></section>
+                    <section class="interest-story-part"><h4>What I'm exploring</h4><p>I'll see something that inspires me and go thrifting to find a particular piece. Inevitably, I'll come home with three things I wasn't looking for and occasionally the one I actually wanted.</p></section>
+                    <section class="interest-story-part"><h4>What stayed with me</h4><p>Apparently, my fashion age is 13. I prefer to think of it as making up for lost time. My wardrobe has several competing personalities, and I'm enjoying getting to know all of them.</p></section>
                 </div>
             </template>
             <template id="interest-food">
                 <div class="interest-story-content">
                     <h3>Food</h3>
-                    <section class="interest-story-part"><h4>The rabbit hole</h4><p>Food belongs on this page because curiosity doesn't stop at work, books, or projects.</p></section>
+                    <section class="interest-story-part"><h4>The rabbit hole</h4><p>I take food perhaps a little too seriously. A great meal brings me ridiculous amounts of joy, and a disappointing one can genuinely upset me. Recently, I've gotten more interested in cooking, where I can experiment without measuring everything to the gram.</p></section>
                     <section class="interest-story-part"><h4>What I'm exploring</h4><p>I haven't yet decided which food experiences or discoveries I'd most want to share here.</p></section>
                     <section class="interest-story-part"><h4>What stayed with me</h4><p>A fuller story belongs here when I've found the right words.</p></section>
                 </div>
