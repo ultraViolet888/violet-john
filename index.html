@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="violet" data-theme-preference="system">
+<html lang="en" data-theme="cyberpunk" data-theme-preference="cyberpunk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,10 +9,10 @@
     <script>
         (function () {
             try {
-                const storedTheme = localStorage.getItem("violet-theme") || "system";
+                const storedTheme = localStorage.getItem("violet-theme") || "cyberpunk";
                 const savedTheme = ["system", "violet", "night", "cyberpunk"].includes(storedTheme)
                     ? storedTheme
-                    : "system";
+                    : "cyberpunk";
                 const systemIsDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
                 const resolvedTheme =
                     savedTheme === "system"
@@ -22,8 +22,8 @@
                 document.documentElement.dataset.themePreference = savedTheme;
                 document.documentElement.dataset.theme = resolvedTheme;
             } catch (error) {
-                document.documentElement.dataset.theme = "violet";
-                document.documentElement.dataset.themePreference = "system";
+                document.documentElement.dataset.theme = "cyberpunk";
+                document.documentElement.dataset.themePreference = "cyberpunk";
             }
         })();
     </script>
