@@ -1212,7 +1212,8 @@ html[data-theme="cyberpunk"] .tabs [role="tab"][aria-selected="true"] {
 .contact-dialog::backdrop { background: rgb(0 0 0 / 0.65); }
 .contact-heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
 .contact-heading h2 { margin: 0; color: var(--color-primary-strong); }
-.contact-close { background: transparent; color: var(--color-text); border: 1px solid var(--color-border); border-radius: 50%; width: 44px; height: 44px; flex-shrink: 0; font-size: 1.5rem; cursor: pointer; }
+.contact-close { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; padding: 0; background: transparent; color: var(--color-text); border: 1px solid var(--color-border); border-radius: 50%; width: 44px; height: 44px; flex-shrink: 0; cursor: pointer; }
+.contact-close svg { display: block; flex-shrink: 0; pointer-events: none; }
 #contact-form { display: grid; gap: 0.65rem; }
 #contact-form label { font-weight: 600; }
 #contact-form input, #contact-form textarea {
