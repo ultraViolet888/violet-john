@@ -30,13 +30,13 @@
             });
             const result = await response.json();
             if (!response.ok || result.ok !== true) {
-                status.textContent = 'Your message could not be sent. Please try again, or contact me on LinkedIn.';
+                status.textContent = 'Your message could not be sent. Please try again, or contact me on LinkedIn!';
                 return;
             }
             form.reset();
             status.textContent = 'Message received! Thanks for reaching out. 💜';
         } catch {
-            status.textContent = 'Delivery could not be confirmed. Please check your connection or try again later.';
+            status.textContent = 'Delivery could not be confirmed. Please check your connection or try again later!';
         } finally {
             clearTimeout(timeout);
             sending = false;
