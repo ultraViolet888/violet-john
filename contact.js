@@ -9,9 +9,31 @@
     const submit = form.querySelector('button[type="submit"]');
     let sending = false;
     open.hidden = false;
+    // Keep unfinished fields in the existing DOM when the dialog closes.
+    // Do not persist personal contact details to browser storage.
     open.addEventListener('click', () => dialog.showModal());
     close.addEventListener('click', () => dialog.close());
     dialog.addEventListener('close', () => open.focus());
+    // Dismiss only when both ends of a pointer gesture are on the backdrop.
+    // This avoids closing when selecting text or dragging out of the dialog.
+    const isBackdrop = (event) => {
+        if (event.target !== dialog) return false;
+        const bounds = dialog.getBoundingClientRect();
+        return event.clientX < bounds.left || event.clientX > bounds.right ||
+            event.clientY < bounds.top || event.clientY > bounds.bottom;
+    };
+    let startedOnBackdrop = false;
+    dialog.addEventListener('pointerdown', (event) => {
+        startedOnBackdrop = event.isPrimary && event.button === 0 && isBackdrop(event);
+    });
+    dialog.addEventListener('pointercancel', () => { startedOnBackdrop = false; });
+    dialog.addEventListener('click', (event) => {
+        if (startedOnBackdrop && isBackdrop(event)) dialog.close();
+        startedOnBackdrop = false;
+    });
+    form.addEventListener('input', () => {
+        if (!sending) status.textContent = '';
+    });
     form.addEventListener('submit', async (event) => {
         event.preventDefault();
         if (sending || !form.reportValidity()) return;
