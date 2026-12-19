@@ -865,6 +865,7 @@ html[data-theme="cyberpunk"] .tabs [role="tab"][aria-selected="true"] {
     .bookshelf-detail h3 { margin: 0 0 0.4rem; font-size: 1.15rem; }
     .bookshelf-detail p { margin: 0 0 0.8rem; }
     .bookshelf-author { color: var(--color-text-muted); font-size: 0.9rem; }
+    .bookshelf-takeaway-label { color: var(--color-text-muted); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
     .bookshelf-detail a { display: inline-block; margin-top: 0.35rem; font-weight: 650; }
     .bookshelf-detail-head { display: flex; gap: 0.75rem; justify-content: space-between; align-items: start; }
     .bookshelf-dismiss {
