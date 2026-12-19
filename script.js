@@ -311,7 +311,9 @@ document.querySelectorAll(".book-grid").forEach(grid => {
             const sourceLabel = source.getAttribute("aria-label") || "";
             const author = sourceLabel.includes(" — ") ?
                 sourceLabel.split(" — ")[1].split(". Open book details")[0] : "";
-            const notes = source.querySelector(".book-tooltip")?.textContent.trim() || "";
+            const noteElement = source.querySelector(".book-tooltip");
+            const notes = noteElement?.textContent.trim() || "";
+            const personalTakeaway = noteElement?.dataset.personalTakeaway === "true";
             const cover = source.querySelector(".book-cover");
             const spine = document.createElement("button");
             spine.type = "button";
@@ -381,6 +383,12 @@ document.querySelectorAll(".book-grid").forEach(grid => {
                     body.append(byline);
                 }
                 if (notes) {
+                    if (personalTakeaway) {
+                        const label = document.createElement("p");
+                        label.className = "bookshelf-takeaway-label";
+                        label.textContent = "My take";
+                        body.append(label);
+                    }
                     const description = document.createElement("p");
                     description.textContent = notes;
                     body.append(description);
